@@ -7,19 +7,19 @@ Welcome to the pygame_maker wiki!
   - [x] create book-keeping class(es) for events
   - [x] create book-keeping class(es) for actions
   - [x] create book-keeping class(es) for action sequences
-  - [ ] manage instances
-  - [ ] object instances (interact with event engine, below)
-    - [ ] draw sprite
+  - [x] manage instances
+  - [x] object instances (interact with event engine, below)
+    - [x] draw sprite
     - [ ] generate collision events
     - [ ] handle minimum set of incoming events
-      - collisions with other object instances
-      - collisions with room boundaries
-      - keyboard/mouse/gamepad input
-      - creation
-      - destruction
-      - execute action sequences
+      - [ ] collisions with other object instances
+      - [x] collisions with room boundaries
+      - [ ] keyboard/mouse/gamepad input
+      - [x] creation
+      - [x] destruction
+      - [x] execute action sequences
 - [ ] basic rooms
 - [ ] basic event engine (prioritizes, queues, and transmits events at scheduled times)
-- [ ] select and implement embedded scripting language
-- [ ] global parameters (those accessed and created in embedded scripts, those referenced in certain action parameters, mouse click xy, etc.)
+- [x] select and implement embedded scripting language
+- [x] global parameters (those accessed and created in embedded scripts, those referenced in certain action parameters, mouse click xy, etc.)
 - [ ] tie pygame maker engine into pygame game loop in pg_template.py
