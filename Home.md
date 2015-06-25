@@ -19,7 +19,7 @@ Welcome to the pygame_maker wiki!
       - [x] destruction
       - [x] execute action sequences
 - [ ] basic rooms
-- [ ] basic event engine (prioritizes, queues, and transmits events at scheduled times)
+- [x] basic event engine (registers event handlers; queues and transmits events)
 - [x] select and implement embedded scripting language
 - [x] global parameters (those accessed and created in embedded scripts, those referenced in certain action parameters, mouse click xy, etc.)
 - [ ] tie pygame maker engine into pygame game loop in pg_template.py
