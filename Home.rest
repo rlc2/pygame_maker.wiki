@@ -8,6 +8,7 @@ Next Steps
 - Drag-and-drop UI for game resource file creation
 
 # Goal reached: Play the ENIGMA tutorial game with the pygame_maker engine
+
 - [x] basic sprites
 - [x] basic sounds
 - [X] object types
