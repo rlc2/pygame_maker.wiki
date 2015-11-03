@@ -12,20 +12,24 @@ Next Steps
 - [x] basic sprites
 - [x] basic sounds
 - [X] object types
+
   - [x] create book-keeping class(es) for events
   - [x] create book-keeping class(es) for actions
   - [x] create book-keeping class(es) for action sequences
   - [x] manage instances
   - [x] object instances (interact with event engine, below)
+
     - [x] draw sprite
     - [X] generate collision events
     - [X] handle minimum set of incoming events
+
       - [X] collisions with other object instances
       - [x] collisions with room boundaries
       - [x] keyboard/mouse/gamepad input
       - [x] creation
       - [x] destruction
       - [x] execute action sequences
+
 - [X] basic rooms
 - [x] basic event engine (registers event handlers; queues and transmits events)
 - [x] select and implement embedded scripting language
