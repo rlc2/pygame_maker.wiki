@@ -1,6 +1,13 @@
-Welcome to the pygame_maker wiki!
+Welcome to the pygame_maker project wiki.
 
-# Current goal: Play the ENIGMA tutorial game with the pygame_maker engine
+==========
+Next Steps
+==========
+
+- Packaging
+- Drag-and-drop UI for game resource file creation
+
+# Goal reached: Play the ENIGMA tutorial game with the pygame_maker engine
 - [x] basic sprites
 - [x] basic sounds
 - [X] object types
@@ -22,4 +29,4 @@ Welcome to the pygame_maker wiki!
 - [x] basic event engine (registers event handlers; queues and transmits events)
 - [x] select and implement embedded scripting language
 - [x] global parameters (those accessed and created in embedded scripts, those referenced in certain action parameters, mouse click xy, etc.)
-- [ ] tie pygame maker engine into pygame game loop in pg_template.py
+- [x] tie pygame maker engine into pygame game loop in pg_template.py
